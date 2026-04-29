@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="petal width (cm) <= 0.75\ngini = 0.66\nsamples = 95\nvalue = [49, 44, 57]\nclass = virginica", fillcolor="#f5effd"] ;
+1 [label="gini = 0.0\nsamples = 30\nvalue = [49, 0, 0]\nclass = setosa", fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="petal length (cm) <= 4.75\ngini = 0.49\nsamples = 65\nvalue = [0.0, 44.0, 57.0]\nclass = virginica", fillcolor="#e2d2f9"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+3 [label="petal width (cm) <= 1.65\ngini = 0.05\nsamples = 27\nvalue = [0, 40, 1]\nclass = versicolor", fillcolor="#3ee684"] ;
+2 -> 3 ;
+4 [label="gini = 0.0\nsamples = 26\nvalue = [0, 40, 0]\nclass = versicolor", fillcolor="#39e581"] ;
+3 -> 4 ;
+5 [label="gini = 0.0\nsamples = 1\nvalue = [0, 0, 1]\nclass = virginica", fillcolor="#8139e5"] ;
+3 -> 5 ;
+6 [label="petal length (cm) <= 5.05\ngini = 0.12\nsamples = 38\nvalue = [0, 4, 56]\nclass = virginica", fillcolor="#8a47e7"] ;
+2 -> 6 ;
+7 [label="sepal width (cm) <= 3.05\ngini = 0.43\nsamples = 10\nvalue = [0, 4, 9]\nclass = virginica", fillcolor="#b991f1"] ;
+6 -> 7 ;
+8 [label="petal width (cm) <= 1.75\ngini = 0.3\nsamples = 8\nvalue = [0, 2, 9]\nclass = virginica", fillcolor="#9d65eb"] ;
+7 -> 8 ;
+9 [label="sepal length (cm) <= 6.35\ngini = 0.44\nsamples = 3\nvalue = [0, 2, 1]\nclass = versicolor", fillcolor="#9cf2c0"] ;
+8 -> 9 ;
+10 [label="gini = 0.0\nsamples = 1\nvalue = [0, 0, 1]\nclass = virginica", fillcolor="#8139e5"] ;
+9 -> 10 ;
+11 [label="gini = 0.0\nsamples = 2\nvalue = [0, 2, 0]\nclass = versicolor", fillcolor="#39e581"] ;
+9 -> 11 ;
+12 [label="gini = 0.0\nsamples = 5\nvalue = [0, 0, 8]\nclass = virginica", fillcolor="#8139e5"] ;
+8 -> 12 ;
+13 [label="gini = 0.0\nsamples = 2\nvalue = [0, 2, 0]\nclass = versicolor", fillcolor="#39e581"] ;
+7 -> 13 ;
+14 [label="gini = 0.0\nsamples = 28\nvalue = [0, 0, 47]\nclass = virginica", fillcolor="#8139e5"] ;
+6 -> 14 ;
+}
